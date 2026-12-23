@@ -1,3 +1,8 @@
+[make.fun bounty](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+
+![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/zhukaikiah/neon-kart-racer/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/zhukaikiah/neon-kart-racer/reward.svg)
 # 霓虹卡丁 · Neon Kart Racer
 
 make.fun 比赛「Make the best kart racer game」参赛作品。
